@@ -8,6 +8,7 @@ import RestaurantsPage from '@/views/RestaurantsPage.vue'
 import MenusPage from '@/views/MenusPage.vue'
 import RegisterPage from '@/views/RegisterPage.vue'
 import LoginPage from '@/views/LoginPage.vue'
+import UsersPage from '@/views/UsersPage.vue'
 
 
 const router = createRouter({
@@ -42,6 +43,11 @@ const router = createRouter({
       path: '/menus',
       name: 'MenusPage',      
       component: MenusPage,
+    },   
+    {
+      path: '/users',
+      name: 'UsersPage',      
+      component: UsersPage,
     },
     {
       path: '/register',

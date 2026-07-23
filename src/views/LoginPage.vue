@@ -7,7 +7,7 @@
         <form @submit.prevent="login">
           <v-text-field v-model="email" label="E-mail"></v-text-field>
 
-          <v-text-field v-model="password" label="Password"></v-text-field>
+          <v-text-field v-model="password" label="Password" type="password"></v-text-field>
 
           <v-btn class="me-4" type="submit"> submit </v-btn>
 

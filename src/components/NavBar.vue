@@ -69,6 +69,7 @@ const paths = ref([
   { icon: 'mdi-heart', text: 'Categories', route: '/categories' },
   { icon: 'mdi-heart', text: 'Restaurants', route: '/restaurants' },
   { icon: 'mdi-heart', text: 'Menus', route: '/menus' },
+  { icon: 'mdi-heart', text: 'Users', route: '/users' },
   { icon: 'mdi-user-outlined', text: 'Register', route: '/register' },
   { icon: 'mdi-lock', text: 'Login', route: '/login' },
 ])
